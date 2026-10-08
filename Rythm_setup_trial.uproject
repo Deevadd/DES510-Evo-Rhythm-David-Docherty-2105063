@@ -101,7 +101,7 @@
 		},
 		{
 			"Name": "GameJuicePro",
-			"Enabled": true
+			"Enabled": false
 		}
 	]
 }
