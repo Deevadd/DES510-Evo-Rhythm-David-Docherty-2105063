@@ -12,54 +12,6 @@
 			]
 		},
 		{
-			"Name": "MidiEngineCore",
-			"Enabled": true,
-			"SupportedTargetPlatforms": [
-				"Win64",
-				"Mac",
-				"Android",
-				"Linux",
-				"IOS"
-			]
-		},
-		{
-			"Name": "MidiEngineRhythmTools",
-			"Enabled": true
-		},
-		{
-			"Name": "EnhancedUICore",
-			"Enabled": true,
-			"SupportedTargetPlatforms": [
-				"Win64",
-				"Mac",
-				"Android",
-				"Linux",
-				"IOS"
-			]
-		},
-		{
-			"Name": "EnhancedUIGrids",
-			"Enabled": true,
-			"SupportedTargetPlatforms": [
-				"Win64",
-				"Mac",
-				"Android",
-				"Linux",
-				"IOS"
-			]
-		},
-		{
-			"Name": "UMGMusicalGrids",
-			"Enabled": true,
-			"SupportedTargetPlatforms": [
-				"Win64",
-				"Mac",
-				"Android",
-				"Linux",
-				"IOS"
-			]
-		},
-		{
 			"Name": "SplineArchitect",
 			"Enabled": true,
 			"MarketplaceURL": "https://store.algosyntax.com/marketplace",
@@ -70,34 +22,6 @@
 				"Linux",
 				"IOS"
 			]
-		},
-		{
-			"Name": "MediaSDK",
-			"Enabled": true,
-			"SupportedTargetPlatforms": [
-				"Win64",
-				"Mac",
-				"Android",
-				"Linux"
-			]
-		},
-		{
-			"Name": "CommonOps",
-			"Enabled": true,
-			"SupportedTargetPlatforms": [
-				"Win64",
-				"Mac",
-				"Android",
-				"Linux"
-			]
-		},
-		{
-			"Name": "CommonContent",
-			"Enabled": true
-		},
-		{
-			"Name": "MidiEngineUI",
-			"Enabled": true
 		},
 		{
 			"Name": "GameJuicePro",
