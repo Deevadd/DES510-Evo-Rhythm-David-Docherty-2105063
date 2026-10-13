@@ -25,7 +25,7 @@
 		},
 		{
 			"Name": "GameJuicePro",
-			"Enabled": false
+			"Enabled": true
 		},
 		{
 			"Name": "PaperZD",
