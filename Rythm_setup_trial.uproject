@@ -98,6 +98,10 @@
 		{
 			"Name": "MidiEngineUI",
 			"Enabled": true
+		},
+		{
+			"Name": "CommonUI",
+			"Enabled": true
 		}
 	]
 }
