@@ -1,6 +1,6 @@
 {
 	"FileVersion": 3,
-	"EngineAssociation": "{2868CA89-46BD-7768-F6ED-BDAA034AFA4B}",
+	"EngineAssociation": "5.8",
 	"Category": "",
 	"Description": "",
 	"Plugins": [
@@ -12,25 +12,9 @@
 			]
 		},
 		{
-			"Name": "SplineArchitect",
-			"Enabled": true,
-			"MarketplaceURL": "https://store.algosyntax.com/marketplace",
-			"SupportedTargetPlatforms": [
-				"Win64",
-				"Mac",
-				"Android",
-				"Linux",
-				"IOS"
-			]
-		},
-		{
 			"Name": "PaperZD",
 			"Enabled": true,
 			"MarketplaceURL": "com.epicgames.launcher://ue/marketplace/content/c4b43502026047d89296cd7bffd92828"
-		},
-		{
-			"Name": "GameJuicePro",
-			"Enabled": true
 		}
 	]
 }
