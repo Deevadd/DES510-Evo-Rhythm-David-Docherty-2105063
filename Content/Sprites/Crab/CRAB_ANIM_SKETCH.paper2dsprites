@@ -1,0 +1,989 @@
+{"frames": {
+
+"ANIM_CRAB_ATTACK_SKETCH_0000.png":
+{
+	"frame": {"x":238,"y":818,"w":201,"h":233},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":48,"y":4,"w":201,"h":233},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_ATTACK_SKETCH_0001.png":
+{
+	"frame": {"x":238,"y":818,"w":201,"h":233},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":48,"y":4,"w":201,"h":233},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_ATTACK_SKETCH_0002.png":
+{
+	"frame": {"x":238,"y":818,"w":201,"h":233},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":48,"y":4,"w":201,"h":233},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_ATTACK_SKETCH_0003.png":
+{
+	"frame": {"x":238,"y":818,"w":201,"h":233},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":48,"y":4,"w":201,"h":233},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_ATTACK_SKETCH_0004.png":
+{
+	"frame": {"x":1,"y":968,"w":212,"h":232},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":20,"y":5,"w":212,"h":232},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_ATTACK_SKETCH_0005.png":
+{
+	"frame": {"x":1,"y":968,"w":212,"h":232},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":20,"y":5,"w":212,"h":232},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_ATTACK_SKETCH_0006.png":
+{
+	"frame": {"x":1,"y":968,"w":212,"h":232},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":20,"y":5,"w":212,"h":232},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_ATTACK_SKETCH_0007.png":
+{
+	"frame": {"x":1,"y":968,"w":212,"h":232},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":20,"y":5,"w":212,"h":232},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_ATTACK_SKETCH_0008.png":
+{
+	"frame": {"x":477,"y":776,"w":212,"h":234},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":17,"y":5,"w":212,"h":234},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_ATTACK_SKETCH_0009.png":
+{
+	"frame": {"x":477,"y":776,"w":212,"h":234},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":17,"y":5,"w":212,"h":234},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_ATTACK_SKETCH_0010.png":
+{
+	"frame": {"x":477,"y":776,"w":212,"h":234},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":17,"y":5,"w":212,"h":234},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_ATTACK_SKETCH_0011.png":
+{
+	"frame": {"x":477,"y":776,"w":212,"h":234},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":17,"y":5,"w":212,"h":234},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_ATTACK_SKETCH_0012.png":
+{
+	"frame": {"x":490,"y":411,"w":165,"h":239},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":54,"y":2,"w":165,"h":239},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_ATTACK_SKETCH_0013.png":
+{
+	"frame": {"x":490,"y":411,"w":165,"h":239},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":54,"y":2,"w":165,"h":239},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_ATTACK_SKETCH_0014.png":
+{
+	"frame": {"x":490,"y":411,"w":165,"h":239},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":54,"y":2,"w":165,"h":239},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_ATTACK_SKETCH_0015.png":
+{
+	"frame": {"x":490,"y":411,"w":165,"h":239},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":54,"y":2,"w":165,"h":239},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_ATTACK_SKETCH_0016.png":
+{
+	"frame": {"x":1,"y":197,"w":198,"h":245},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":1,"w":198,"h":245},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_ATTACK_SKETCH_0017.png":
+{
+	"frame": {"x":1,"y":197,"w":198,"h":245},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":1,"w":198,"h":245},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_ATTACK_SKETCH_0018.png":
+{
+	"frame": {"x":1,"y":197,"w":198,"h":245},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":1,"w":198,"h":245},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_ATTACK_SKETCH_0019.png":
+{
+	"frame": {"x":1,"y":197,"w":198,"h":245},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":1,"w":198,"h":245},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_ATTACK_SKETCH_0020.png":
+{
+	"frame": {"x":731,"y":413,"w":199,"h":236},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":2,"w":199,"h":236},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_ATTACK_SKETCH_0021.png":
+{
+	"frame": {"x":731,"y":413,"w":199,"h":236},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":2,"w":199,"h":236},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_ATTACK_SKETCH_0022.png":
+{
+	"frame": {"x":731,"y":413,"w":199,"h":236},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":2,"w":199,"h":236},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_ATTACK_SKETCH_0023.png":
+{
+	"frame": {"x":731,"y":413,"w":199,"h":236},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":2,"w":199,"h":236},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0000.png":
+{
+	"frame": {"x":248,"y":233,"w":196,"h":240},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":34,"y":3,"w":196,"h":240},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0001.png":
+{
+	"frame": {"x":248,"y":233,"w":196,"h":240},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":34,"y":3,"w":196,"h":240},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0002.png":
+{
+	"frame": {"x":248,"y":233,"w":196,"h":240},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":34,"y":3,"w":196,"h":240},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0003.png":
+{
+	"frame": {"x":248,"y":233,"w":196,"h":240},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":34,"y":3,"w":196,"h":240},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0004.png":
+{
+	"frame": {"x":248,"y":233,"w":196,"h":240},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":34,"y":3,"w":196,"h":240},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0005.png":
+{
+	"frame": {"x":248,"y":233,"w":196,"h":240},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":34,"y":3,"w":196,"h":240},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0006.png":
+{
+	"frame": {"x":248,"y":233,"w":196,"h":240},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":34,"y":3,"w":196,"h":240},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0007.png":
+{
+	"frame": {"x":248,"y":233,"w":196,"h":240},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":34,"y":3,"w":196,"h":240},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0008.png":
+{
+	"frame": {"x":242,"y":431,"w":195,"h":238},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":5,"w":195,"h":238},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0009.png":
+{
+	"frame": {"x":242,"y":431,"w":195,"h":238},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":5,"w":195,"h":238},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0010.png":
+{
+	"frame": {"x":242,"y":431,"w":195,"h":238},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":5,"w":195,"h":238},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0011.png":
+{
+	"frame": {"x":242,"y":431,"w":195,"h":238},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":5,"w":195,"h":238},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0012.png":
+{
+	"frame": {"x":242,"y":431,"w":195,"h":238},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":5,"w":195,"h":238},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0013.png":
+{
+	"frame": {"x":242,"y":431,"w":195,"h":238},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":5,"w":195,"h":238},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0014.png":
+{
+	"frame": {"x":242,"y":431,"w":195,"h":238},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":5,"w":195,"h":238},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0015.png":
+{
+	"frame": {"x":242,"y":431,"w":195,"h":238},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":5,"w":195,"h":238},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0016.png":
+{
+	"frame": {"x":1,"y":602,"w":186,"h":237},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":5,"w":186,"h":237},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0017.png":
+{
+	"frame": {"x":1,"y":602,"w":186,"h":237},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":5,"w":186,"h":237},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0018.png":
+{
+	"frame": {"x":1,"y":602,"w":186,"h":237},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":5,"w":186,"h":237},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0019.png":
+{
+	"frame": {"x":1,"y":602,"w":186,"h":237},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":5,"w":186,"h":237},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0020.png":
+{
+	"frame": {"x":1,"y":602,"w":186,"h":237},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":5,"w":186,"h":237},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0021.png":
+{
+	"frame": {"x":1,"y":602,"w":186,"h":237},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":5,"w":186,"h":237},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0022.png":
+{
+	"frame": {"x":1,"y":602,"w":186,"h":237},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":5,"w":186,"h":237},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0023.png":
+{
+	"frame": {"x":1,"y":602,"w":186,"h":237},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":5,"w":186,"h":237},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0024.png":
+{
+	"frame": {"x":482,"y":578,"w":196,"h":236},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":5,"w":196,"h":236},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0025.png":
+{
+	"frame": {"x":482,"y":578,"w":196,"h":236},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":5,"w":196,"h":236},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0026.png":
+{
+	"frame": {"x":482,"y":578,"w":196,"h":236},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":5,"w":196,"h":236},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0027.png":
+{
+	"frame": {"x":482,"y":578,"w":196,"h":236},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":5,"w":196,"h":236},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0028.png":
+{
+	"frame": {"x":482,"y":578,"w":196,"h":236},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":5,"w":196,"h":236},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0029.png":
+{
+	"frame": {"x":482,"y":578,"w":196,"h":236},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":5,"w":196,"h":236},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0030.png":
+{
+	"frame": {"x":482,"y":578,"w":196,"h":236},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":5,"w":196,"h":236},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0031.png":
+{
+	"frame": {"x":482,"y":578,"w":196,"h":236},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":5,"w":196,"h":236},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0032.png":
+{
+	"frame": {"x":1,"y":602,"w":186,"h":237},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":5,"w":186,"h":237},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0033.png":
+{
+	"frame": {"x":1,"y":602,"w":186,"h":237},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":5,"w":186,"h":237},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0034.png":
+{
+	"frame": {"x":1,"y":602,"w":186,"h":237},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":5,"w":186,"h":237},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0035.png":
+{
+	"frame": {"x":1,"y":602,"w":186,"h":237},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":5,"w":186,"h":237},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0036.png":
+{
+	"frame": {"x":1,"y":602,"w":186,"h":237},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":5,"w":186,"h":237},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0037.png":
+{
+	"frame": {"x":1,"y":602,"w":186,"h":237},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":5,"w":186,"h":237},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0038.png":
+{
+	"frame": {"x":1,"y":602,"w":186,"h":237},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":5,"w":186,"h":237},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0039.png":
+{
+	"frame": {"x":1,"y":602,"w":186,"h":237},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":5,"w":186,"h":237},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0040.png":
+{
+	"frame": {"x":242,"y":431,"w":195,"h":238},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":5,"w":195,"h":238},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0041.png":
+{
+	"frame": {"x":242,"y":431,"w":195,"h":238},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":5,"w":195,"h":238},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0042.png":
+{
+	"frame": {"x":242,"y":431,"w":195,"h":238},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":5,"w":195,"h":238},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0043.png":
+{
+	"frame": {"x":242,"y":431,"w":195,"h":238},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":5,"w":195,"h":238},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0044.png":
+{
+	"frame": {"x":242,"y":431,"w":195,"h":238},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":5,"w":195,"h":238},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0045.png":
+{
+	"frame": {"x":242,"y":431,"w":195,"h":238},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":5,"w":195,"h":238},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0046.png":
+{
+	"frame": {"x":242,"y":431,"w":195,"h":238},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":5,"w":195,"h":238},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_IDLE_SKETCH_0047.png":
+{
+	"frame": {"x":242,"y":431,"w":195,"h":238},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":5,"w":195,"h":238},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_PIERCE_SKETCH_0000.png":
+{
+	"frame": {"x":1,"y":790,"w":176,"h":235},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":38,"y":6,"w":176,"h":235},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_PIERCE_SKETCH_0001.png":
+{
+	"frame": {"x":1,"y":790,"w":176,"h":235},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":38,"y":6,"w":176,"h":235},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_PIERCE_SKETCH_0002.png":
+{
+	"frame": {"x":1,"y":790,"w":176,"h":235},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":38,"y":6,"w":176,"h":235},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_PIERCE_SKETCH_0003.png":
+{
+	"frame": {"x":1,"y":790,"w":176,"h":235},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":38,"y":6,"w":176,"h":235},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_PIERCE_SKETCH_0004.png":
+{
+	"frame": {"x":720,"y":614,"w":171,"h":235},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":43,"y":6,"w":171,"h":235},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_PIERCE_SKETCH_0005.png":
+{
+	"frame": {"x":720,"y":614,"w":171,"h":235},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":43,"y":6,"w":171,"h":235},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_PIERCE_SKETCH_0006.png":
+{
+	"frame": {"x":720,"y":614,"w":171,"h":235},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":43,"y":6,"w":171,"h":235},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_PIERCE_SKETCH_0007.png":
+{
+	"frame": {"x":720,"y":614,"w":171,"h":235},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":43,"y":6,"w":171,"h":235},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_PIERCE_SKETCH_0008.png":
+{
+	"frame": {"x":256,"y":1,"w":248,"h":230},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":16,"w":248,"h":230},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_PIERCE_SKETCH_0009.png":
+{
+	"frame": {"x":256,"y":1,"w":248,"h":230},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":16,"w":248,"h":230},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_PIERCE_SKETCH_0010.png":
+{
+	"frame": {"x":256,"y":1,"w":248,"h":230},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":16,"w":248,"h":230},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_PIERCE_SKETCH_0011.png":
+{
+	"frame": {"x":256,"y":1,"w":248,"h":230},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":16,"w":248,"h":230},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_PIERCE_SKETCH_0012.png":
+{
+	"frame": {"x":256,"y":1,"w":248,"h":230},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":16,"w":248,"h":230},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_PIERCE_SKETCH_0013.png":
+{
+	"frame": {"x":256,"y":1,"w":248,"h":230},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":16,"w":248,"h":230},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_PIERCE_SKETCH_0014.png":
+{
+	"frame": {"x":256,"y":1,"w":248,"h":230},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":16,"w":248,"h":230},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_PIERCE_SKETCH_0015.png":
+{
+	"frame": {"x":506,"y":193,"w":216,"h":240},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":1,"w":216,"h":240},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_PIERCE_SKETCH_0016.png":
+{
+	"frame": {"x":506,"y":193,"w":216,"h":240},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":1,"w":216,"h":240},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_PIERCE_SKETCH_0017.png":
+{
+	"frame": {"x":506,"y":193,"w":216,"h":240},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":1,"w":216,"h":240},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_PIERCE_SKETCH_0018.png":
+{
+	"frame": {"x":506,"y":193,"w":216,"h":240},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":1,"w":216,"h":240},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_PIERCE_SKETCH_0019.png":
+{
+	"frame": {"x":506,"y":193,"w":216,"h":240},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":1,"w":216,"h":240},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_PIERCE_SKETCH_0020.png":
+{
+	"frame": {"x":506,"y":193,"w":216,"h":240},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":1,"w":216,"h":240},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_PIERCE_SKETCH_0021.png":
+{
+	"frame": {"x":752,"y":1,"w":210,"h":242},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":0,"w":210,"h":242},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_PIERCE_SKETCH_0022.png":
+{
+	"frame": {"x":752,"y":1,"w":210,"h":242},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":0,"w":210,"h":242},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_PIERCE_SKETCH_0023.png":
+{
+	"frame": {"x":752,"y":1,"w":210,"h":242},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":0,"w":210,"h":242},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_SIDE_SKETCH_0000.png":
+{
+	"frame": {"x":240,"y":628,"w":188,"h":235},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":11,"y":3,"w":188,"h":235},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_SIDE_SKETCH_0001.png":
+{
+	"frame": {"x":240,"y":628,"w":188,"h":235},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":11,"y":3,"w":188,"h":235},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_SIDE_SKETCH_0002.png":
+{
+	"frame": {"x":240,"y":628,"w":188,"h":235},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":11,"y":3,"w":188,"h":235},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_SIDE_SKETCH_0003.png":
+{
+	"frame": {"x":240,"y":628,"w":188,"h":235},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":11,"y":3,"w":188,"h":235},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_SIDE_SKETCH_0004.png":
+{
+	"frame": {"x":506,"y":1,"w":190,"h":244},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":20,"y":3,"w":190,"h":244},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_SIDE_SKETCH_0005.png":
+{
+	"frame": {"x":506,"y":1,"w":190,"h":244},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":20,"y":3,"w":190,"h":244},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_SIDE_SKETCH_0006.png":
+{
+	"frame": {"x":748,"y":213,"w":198,"h":239},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":29,"y":12,"w":198,"h":239},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_SIDE_SKETCH_0007.png":
+{
+	"frame": {"x":748,"y":213,"w":198,"h":239},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":29,"y":12,"w":198,"h":239},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_SIDE_SKETCH_0008.png":
+{
+	"frame": {"x":748,"y":213,"w":198,"h":239},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":29,"y":12,"w":198,"h":239},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_SIDE_SKETCH_0009.png":
+{
+	"frame": {"x":748,"y":213,"w":198,"h":239},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":29,"y":12,"w":198,"h":239},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_SIDE_SKETCH_0010.png":
+{
+	"frame": {"x":748,"y":213,"w":198,"h":239},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":29,"y":12,"w":198,"h":239},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_SIDE_SKETCH_0011.png":
+{
+	"frame": {"x":748,"y":213,"w":198,"h":239},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":29,"y":12,"w":198,"h":239},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_SIDE_SKETCH_0012.png":
+{
+	"frame": {"x":713,"y":787,"w":202,"h":221},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":38,"y":18,"w":202,"h":221},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_SIDE_SKETCH_0013.png":
+{
+	"frame": {"x":713,"y":787,"w":202,"h":221},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":38,"y":18,"w":202,"h":221},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_SIDE_SKETCH_0014.png":
+{
+	"frame": {"x":713,"y":787,"w":202,"h":221},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":38,"y":18,"w":202,"h":221},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_SIDE_SKETCH_0015.png":
+{
+	"frame": {"x":713,"y":787,"w":202,"h":221},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":38,"y":18,"w":202,"h":221},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_SIDE_SKETCH_0016.png":
+{
+	"frame": {"x":713,"y":787,"w":202,"h":221},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":38,"y":18,"w":202,"h":221},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_SIDE_SKETCH_0017.png":
+{
+	"frame": {"x":713,"y":787,"w":202,"h":221},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":38,"y":18,"w":202,"h":221},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_SIDE_SKETCH_0018.png":
+{
+	"frame": {"x":1,"y":397,"w":203,"h":239},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":47,"y":7,"w":203,"h":239},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_SIDE_SKETCH_0019.png":
+{
+	"frame": {"x":1,"y":397,"w":203,"h":239},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":47,"y":7,"w":203,"h":239},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_SIDE_SKETCH_0020.png":
+{
+	"frame": {"x":1,"y":397,"w":203,"h":239},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":47,"y":7,"w":203,"h":239},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_SIDE_SKETCH_0021.png":
+{
+	"frame": {"x":1,"y":397,"w":203,"h":239},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":47,"y":7,"w":203,"h":239},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_SIDE_SKETCH_0022.png":
+{
+	"frame": {"x":1,"y":1,"w":194,"h":253},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":20,"y":0,"w":194,"h":253},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_SIDE_SKETCH_0023.png":
+{
+	"frame": {"x":1,"y":1,"w":194,"h":253},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":20,"y":0,"w":194,"h":253},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_SIDE_SKETCH_0024.png":
+{
+	"frame": {"x":240,"y":628,"w":188,"h":235},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":11,"y":3,"w":188,"h":235},
+	"sourceSize": {"w":256,"h":256}
+},
+"ANIM_CRAB_SIDE_SKETCH_0025.png":
+{
+	"frame": {"x":240,"y":628,"w":188,"h":235},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":11,"y":3,"w":188,"h":235},
+	"sourceSize": {"w":256,"h":256}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"target": "paper2d", 
+	"image": "CRAB_ANIM_SKETCH.png",
+	"format": "RGBA8888",
+	"size": {"w":1024,"h":2048},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:201f385485a5a1c1c0bf784b2dc4ffc0:2a5a8a6c7bd4e7b14b7a74ede574284f:b63cc3f4e5c25c029c246f2c58920f97$"
+}
+}
