@@ -3,6 +3,16 @@
 	"EngineAssociation": "{917E7410-4BA4-4F3A-53F3-2F843C7E2B74}",
 	"Category": "",
 	"Description": "",
+	"Modules": [
+		{
+			"Name": "Rythm_setup_trial",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"AdditionalDependencies": [
+				"Engine"
+			]
+		}
+	],
 	"Plugins": [
 		{
 			"Name": "ModelingToolsEditorMode",
